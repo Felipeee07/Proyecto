@@ -1,0 +1,33 @@
+package co.edu.poli.proyecto.model;
+
+public class AlimentoDeshidratado extends Producto {
+    private double temperaturaEsperada;
+
+    public AlimentoDeshidratado() {
+        super();
+    }
+
+    public AlimentoDeshidratado(String codigo, String nombre, String fechaCaducidad, 
+                                int cantidad, double temperaturaEsperada) {
+        super(codigo, nombre, fechaCaducidad, cantidad);
+        this.temperaturaEsperada = temperaturaEsperada;
+    }
+
+    @Override
+    public boolean esCaducado() {
+        // Implementación específica para alimentos deshidratados
+        return super.esCaducado();
+    }
+
+    // Getters y Setters
+    public double getTemperaturaEsperada() { return temperaturaEsperada; }
+    public void setTemperaturaEsperada(double temperaturaEsperada) { 
+        this.temperaturaEsperada = temperaturaEsperada; 
+    }
+
+    @Override
+    public String toString() {
+        return "AlimentoDeshidratado{" + super.toString() + 
+               ", temperaturaEsperada=" + temperaturaEsperada + "}";
+    }
+}
