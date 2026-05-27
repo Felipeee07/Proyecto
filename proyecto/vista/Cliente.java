@@ -46,7 +46,7 @@ public class Cliente {
                     System.out.println("\n¡Gracias por usar el sistema! Hasta luego.");
                     break;
                 default:
-                    System.out.println("\n❌ Opción inválida. Intente nuevamente.");
+                    System.out.println("\nOpción inválida. Intente nuevamente.");
             }
         } while (opcion != 0);
 
@@ -76,7 +76,7 @@ public class Cliente {
         System.out.println("\n--- LISTA DE ALIMENTOS DESHIDRATADOS ---");
         Producto[] productos = servicio.read();
         if (productos.length == 0) {
-            System.out.println("⚠ No hay alimentos registrados");
+            System.out.println(" No hay alimentos registrados");
         } else {
             for (int i = 0; i < productos.length; i++) {
                 System.out.println((i + 1) + ". " + productos[i]);
@@ -93,7 +93,7 @@ public class Cliente {
             System.out.println("\n✓ Alimento encontrado:");
             System.out.println(p);
         } else {
-            System.out.println("\n❌ Alimento no encontrado");
+            System.out.println("\nAlimento no encontrado");
         }
     }
 
